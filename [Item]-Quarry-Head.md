@@ -1,0 +1,1 @@
+The expensive part of the quarry, does all the mining.
